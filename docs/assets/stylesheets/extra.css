@@ -1,0 +1,21 @@
+/* Track cards on the home page */
+.md-typeset .grid.cards > ul > li {
+  border-radius: 0.4rem;
+}
+
+/* Level badges: <span class="lvl lvl-1">Basics</span> */
+.md-typeset .lvl {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  border-radius: 1rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+.md-typeset .lvl-1 { background: #2e7d3226; color: #2e7d32; }
+.md-typeset .lvl-2 { background: #ef6c0026; color: #ef6c00; }
+.md-typeset .lvl-3 { background: #c6282826; color: #c62828; }
+[data-md-color-scheme="slate"] .md-typeset .lvl-1 { color: #81c784; }
+[data-md-color-scheme="slate"] .md-typeset .lvl-2 { color: #ffb74d; }
+[data-md-color-scheme="slate"] .md-typeset .lvl-3 { color: #e57373; }
